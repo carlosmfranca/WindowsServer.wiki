@@ -7,4 +7,6 @@ Implementar cluster Hyper-V Two-Nodes com S2D (Storage Spaces Direct).
 
 # **Cenário**
 No cenário proposto vou utilizar na formação do laboratório:
-* Duas máquinas virtuais com Windows Server 2022 Core.
+* Duas máquinas virtuais com Windows Server 2022 Core. Ambas tiveram a exposição do processor do hardware para receber a função do Hyper-V;
+
+PowerShell: `Set-VMProcessor -VMName "FC-NODE01" -ExposeVirtualizationExtensions $true`
